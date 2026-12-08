@@ -6,17 +6,7 @@ Static version of the EHEM project website, restored from a WordPress backup.
 
 The archive preserves the original content, news, images, galleries, video, interactive map, and responsive design. Fonts and media are hosted locally. Links to 3D viewers, publications, team profiles, and social media are external.
 
-A project closure notice appears on the homepage and in Newsroom. The contact form, search, analytics, and cookie consent tools have been removed.
-
-## Deployment
-
-1. Push the project files to the `main` branch of `UPC-ViRVIG/ehemproject`, respecting `.gitignore`.
-2. In **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**.
-3. The included workflow builds `_site/` and deploys it automatically.
-
-Do not upload `_site/` or `.work/`. Deployment does not require WordPress, PHP, MySQL, or Node packages.
-
-The redirect from `ehemproject.eu` must be configured separately with the domain or hosting provider.
+A project end notice appears on the homepage and in Newsroom. The contact form, search, analytics, and cookie consent tools have been removed.
 
 ## Maintenance
 
