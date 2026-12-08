@@ -1,0 +1,8 @@
+/* Archive additions; the original Hello Elementor and Elementor styles are preserved. */
+.archive-notice{background:#fff8e4;color:#2b2924;border-block:1px solid #cb9700;padding:16px 24px;font-family:Raleway,sans-serif;font-size:16px;line-height:1.55}
+.archive-notice p{max-width:1140px;margin:0 auto}
+:focus-visible{outline:3px solid #cb9700;outline-offset:4px}
+img,video{max-width:100%}
+.elementor-widget-text-editor{min-width:0;overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;animation-iteration-count:1!important}}
+@media(max-width:767px){.archive-notice{padding:14px 20px;font-size:14px}}
